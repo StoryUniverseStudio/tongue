@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "tongue",
+  "title": "Tongue",
+  "description": "A human tongue for Blender, which follows the shape of the mouth and jaw.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/tongue",
+  "tags": ["anatomy", "character", "human", "mouth", "tongue"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "sources": [
+    {
+      "title": "MakeHuman system assets, tongue",
+      "author": "Data Collection AB, Joel Palmius and Jonas Hauquier",
+      "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "license": "CC0-1.0"
+    }
+  ],
+  "interface": {
+    "offers": [
+      {
+        "name": "Tongue",
+        "kind": "node_group",
+        "file": "Tongue.blend",
+        "settings": [
+          {"name": "Body", "type": "object", "description": "The Human body to sit on"},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          },
+          {
+            "name": "Smoothness",
+            "type": "integer",
+            "default": 2,
+            "min": 0,
+            "max": 4,
+            "description": "At most 1 at Standard and 0 at Background"
+          }
+        ],
+        "slots": ["Tongue"]
+      },
+      {"name": "Tongue", "kind": "object", "file": "Tongue.blend"}
+    ]
+  }
+}
