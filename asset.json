@@ -4,7 +4,7 @@
   "name": "tongue",
   "title": "Tongue",
   "description": "A human tongue for Blender, which follows the shape of the mouth and jaw.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/tongue",
@@ -33,6 +33,24 @@
             "default": "Hero",
             "choices": ["Hero", "Standard", "Background"],
             "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          },
+          {
+            "name": "Tongue up",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Lifts the tip to the roof of the mouth, as for l, t, d and n"
+          },
+          {
+            "name": "Tongue out",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Puts the tip between the teeth, as for th. Open the jaw a little too"
           },
           {
             "name": "Smoothness",

@@ -5,6 +5,7 @@ A human tongue for Blender, which follows the shape of the mouth and jaw.
 ![A tongue from the side](images/preview.jpg)
 
 - **Follows the jaw** and the size of the mouth
+- **Moves for speech:** the tip goes up for l, t, d and n, and between the teeth for th
 - **Three detail levels**
 - **CC0:** free for anything, with no credit needed
 
@@ -23,10 +24,6 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 | Smoothness | At most 1 at Standard and 0 at Background | 0 to 4 |
 
 **Material slots:** Tongue.
-
-## Limits
-
-- It rests in the mouth. It can't be posed for speech.
 
 ## Where it comes from
 
@@ -58,4 +55,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** adds Tongue up and Tongue out, for speech. The tongue is slightly narrower and its tip rests further back, so it no longer cuts into the teeth
 - **1.0.0:** first version
