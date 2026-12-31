@@ -4,7 +4,7 @@
   "name": "tongue",
   "title": "Tongue",
   "description": "A human tongue for Blender, which follows the shape of the mouth and jaw.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/tongue",
@@ -51,6 +51,14 @@
             "min": 0.0,
             "max": 1.0,
             "description": "Puts the tip between the teeth, as for th. Open the jaw a little too"
+          },
+          {
+            "name": "Age",
+            "type": "number",
+            "default": 30.0,
+            "min": 2.0,
+            "max": 100.0,
+            "description": "In years. A child has a slightly smaller tongue. Above 18 it changes nothing"
           },
           {
             "name": "Smoothness",

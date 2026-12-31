@@ -21,6 +21,7 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 |---|---|---|
 | Body | The Human body to sit on |  |
 | Detail | Hero for close-ups, Standard for a few metres away, Background for filling a scene | Hero, Standard, Background |
+| Age | In years. A child has a slightly smaller tongue | 2 to 100 |
 | Smoothness | At most 1 at Standard and 0 at Background | 0 to 4 |
 
 **Material slots:** Tongue.
@@ -55,5 +56,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.0:** adds Age, for children. Nothing changes from 18 up
 - **1.1.0:** adds Tongue up and Tongue out, for speech. The tongue is slightly narrower and its tip rests further back, so it no longer cuts into the teeth
 - **1.0.0:** first version
