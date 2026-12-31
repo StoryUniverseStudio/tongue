@@ -56,6 +56,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.3.1:** lists the settings that move something. The Blender file is the same. The script that makes it is now in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring)
 - **1.3.0:** Age now starts at birth, with a smaller tongue for babies. Nothing changes from 2 up
 - **1.2.0:** adds Age, for children. Nothing changes from 18 up
 - **1.1.0:** adds Tongue up and Tongue out, for speech. The tongue is slightly narrower and its tip rests further back, so it no longer cuts into the teeth
